@@ -1,0 +1,21 @@
+{
+  "name": "Arumap - Aruba Transit & Offline Map",
+  "short_name": "Arumap",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e111d",
+  "theme_color": "#13162f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

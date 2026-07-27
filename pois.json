@@ -1,0 +1,3114 @@
+[
+  {
+    "name": "Alto Vista Chapel",
+    "category": "landmark",
+    "lat": 12.5759787,
+    "lon": -70.0109298,
+    "tags": {}
+  },
+  {
+    "name": "Fontein Cave",
+    "category": "landmark",
+    "lat": 12.4929282,
+    "lon": -69.9073335,
+    "tags": {}
+  },
+  {
+    "name": "Tunnel of Love",
+    "category": "landmark",
+    "lat": 12.4728209,
+    "lon": -69.8964972,
+    "tags": {}
+  },
+  {
+    "name": "Sero Jamanota",
+    "category": "landmark",
+    "lat": 12.4874094,
+    "lon": -69.9404811,
+    "tags": {}
+  },
+  {
+    "name": "Divi Divi Tree",
+    "category": "landmark",
+    "lat": 12.5545624,
+    "lon": -70.0550645,
+    "tags": {}
+  },
+  {
+    "name": "Natural Bridge (collapsed)",
+    "category": "landmark",
+    "lat": 12.5407503,
+    "lon": -69.9581188,
+    "tags": {}
+  },
+  {
+    "name": "Chinese Vegetable Garden",
+    "category": "landmark",
+    "lat": 12.4930849,
+    "lon": -69.9058359,
+    "tags": {}
+  },
+  {
+    "name": "Guadirikiri Cave",
+    "category": "landmark",
+    "lat": 12.4825269,
+    "lon": -69.8995204,
+    "tags": {}
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.4186457,
+    "lon": -69.8698883,
+    "tags": {}
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.4179125,
+    "lon": -69.8698758,
+    "tags": {}
+  },
+  {
+    "name": "Pinchos Bar and Grill",
+    "category": "restaurant",
+    "lat": 12.5104125,
+    "lon": -70.030664,
+    "tags": {}
+  },
+  {
+    "name": "Sero Arikok",
+    "category": "landmark",
+    "lat": 12.505682,
+    "lon": -69.9431545,
+    "tags": {}
+  },
+  {
+    "name": "Natural Baby Bridge",
+    "category": "landmark",
+    "lat": 12.5410949,
+    "lon": -69.9580742,
+    "tags": {}
+  },
+  {
+    "name": "To All Seamen Anchor",
+    "category": "landmark",
+    "lat": 12.4342502,
+    "lon": -69.8767629,
+    "tags": {}
+  },
+  {
+    "name": "Boca Prins",
+    "category": "landmark",
+    "lat": 12.4977955,
+    "lon": -69.9075557,
+    "tags": {}
+  },
+  {
+    "name": "Cunucu Arikok",
+    "category": "landmark",
+    "lat": 12.5076367,
+    "lon": -69.9496019,
+    "tags": {}
+  },
+  {
+    "name": "Masiduri",
+    "category": "landmark",
+    "lat": 12.4860341,
+    "lon": -69.9508901,
+    "tags": {}
+  },
+  {
+    "name": "Miralamar",
+    "category": "landmark",
+    "lat": 12.49492,
+    "lon": -69.9439831,
+    "tags": {}
+  },
+  {
+    "name": "Plantage Prins",
+    "category": "landmark",
+    "lat": 12.4949609,
+    "lon": -69.9110369,
+    "tags": {}
+  },
+  {
+    "name": "Sero Cabai",
+    "category": "landmark",
+    "lat": 12.4923821,
+    "lon": -69.9364641,
+    "tags": {}
+  },
+  {
+    "name": "Barefoot",
+    "category": "restaurant",
+    "lat": 12.5085281,
+    "lon": -70.0293838,
+    "tags": {
+      "opening_hours": "17:00-22:00",
+      "website": "https://www.barefootaruba.com/"
+    }
+  },
+  {
+    "name": "The Dutch Pancakehouse",
+    "category": "restaurant",
+    "lat": 12.5164987,
+    "lon": -70.0372542,
+    "tags": {}
+  },
+  {
+    "name": "Caf\u00e9 the Plaza",
+    "category": "restaurant",
+    "lat": 12.5164308,
+    "lon": -70.0372003,
+    "tags": {
+      "website": "https://www.cafetheplaza.com/"
+    }
+  },
+  {
+    "name": "La Trattoria El Faro Blanco",
+    "category": "restaurant",
+    "lat": 12.6134546,
+    "lon": -70.052266,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "Sweet Peppers Restaurant and Bar",
+    "category": "restaurant",
+    "lat": 12.5642239,
+    "lon": -70.0322606,
+    "tags": {}
+  },
+  {
+    "name": "Scabeche Restaurant & Bar",
+    "category": "restaurant",
+    "lat": 12.5679623,
+    "lon": -70.0220038,
+    "tags": {
+      "cuisine": "spanish"
+    }
+  },
+  {
+    "name": "Papiamento Restaurant",
+    "category": "restaurant",
+    "lat": 12.5628311,
+    "lon": -70.0369813,
+    "tags": {
+      "cuisine": "seafood"
+    }
+  },
+  {
+    "name": "Casa Tua Pizzeria",
+    "category": "restaurant",
+    "lat": 12.5162654,
+    "lon": -70.0370286,
+    "tags": {
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Le Garage Restaurant",
+    "category": "restaurant",
+    "lat": 12.5172845,
+    "lon": -70.0366986,
+    "tags": {}
+  },
+  {
+    "name": "Starbucks",
+    "category": "restaurant",
+    "lat": 12.5171914,
+    "lon": -70.0367682,
+    "tags": {
+      "brand": "Starbucks",
+      "cuisine": "coffee_shop"
+    }
+  },
+  {
+    "name": "Sushi-Ya",
+    "category": "restaurant",
+    "lat": 12.5171369,
+    "lon": -70.0367924,
+    "tags": {
+      "cuisine": "sushi"
+    }
+  },
+  {
+    "name": "Hung Paradise",
+    "category": "restaurant",
+    "lat": 12.5167336,
+    "lon": -70.0371209,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "7 West",
+    "category": "restaurant",
+    "lat": 12.5198504,
+    "lon": -70.040758,
+    "tags": {}
+  },
+  {
+    "name": "Gianni\u00b4s Ristorante Italiano",
+    "category": "restaurant",
+    "lat": 12.5687527,
+    "lon": -70.04505,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "Papillon Restaurant",
+    "category": "restaurant",
+    "lat": 12.5680538,
+    "lon": -70.0450193,
+    "tags": {
+      "cuisine": "international"
+    }
+  },
+  {
+    "name": "Bugaloe",
+    "category": "restaurant",
+    "lat": 12.5682396,
+    "lon": -70.0487281,
+    "tags": {}
+  },
+  {
+    "name": "Sumberjaya",
+    "category": "restaurant",
+    "lat": 12.526354,
+    "lon": -70.0463477,
+    "tags": {
+      "cuisine": "surinamese"
+    }
+  },
+  {
+    "name": "Supermarket Morocho",
+    "category": "shop",
+    "lat": 12.5221463,
+    "lon": -70.0353292,
+    "tags": {}
+  },
+  {
+    "name": "Taste of Belgium",
+    "category": "restaurant",
+    "lat": 12.5738379,
+    "lon": -70.0425518,
+    "tags": {}
+  },
+  {
+    "name": "Iguana Cantina",
+    "category": "restaurant",
+    "lat": 12.574489,
+    "lon": -70.0441438,
+    "tags": {}
+  },
+  {
+    "name": "Starbucks",
+    "category": "restaurant",
+    "lat": 12.5738506,
+    "lon": -70.0443824,
+    "tags": {}
+  },
+  {
+    "name": "Scala",
+    "category": "restaurant",
+    "lat": 12.5738112,
+    "lon": -70.0443264,
+    "tags": {}
+  },
+  {
+    "name": "Sbarro",
+    "category": "restaurant",
+    "lat": 12.5736118,
+    "lon": -70.0443862,
+    "tags": {
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Texas de Brazil",
+    "category": "restaurant",
+    "lat": 12.5733646,
+    "lon": -70.0443142,
+    "tags": {}
+  },
+  {
+    "name": "Touchdown Sports Bar and Grill",
+    "category": "restaurant",
+    "lat": 12.5704564,
+    "lon": -70.044554,
+    "tags": {}
+  },
+  {
+    "name": "Tomato Charlie's Pizza",
+    "category": "restaurant",
+    "lat": 12.570296,
+    "lon": -70.0446338,
+    "tags": {
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Salt and Pepper",
+    "category": "restaurant",
+    "lat": 12.5698826,
+    "lon": -70.0446342,
+    "tags": {
+      "opening_hours": "Mo-Su 08:00-01:00",
+      "website": "https://www.saltandpepperaruba.com/"
+    }
+  },
+  {
+    "name": "J.H. Yee's Asian Bistro",
+    "category": "restaurant",
+    "lat": 12.5689036,
+    "lon": -70.0445144,
+    "tags": {
+      "cuisine": "asian"
+    }
+  },
+  {
+    "name": "Craft",
+    "category": "restaurant",
+    "lat": 12.5683339,
+    "lon": -70.0452059,
+    "tags": {
+      "cuisine": "coffee_shop"
+    }
+  },
+  {
+    "name": "Double Down Sports Bar & Grill",
+    "category": "restaurant",
+    "lat": 12.5493879,
+    "lon": -70.0530596,
+    "tags": {}
+  },
+  {
+    "name": "Saladmaster",
+    "category": "restaurant",
+    "lat": 12.5526997,
+    "lon": -70.0378327,
+    "tags": {}
+  },
+  {
+    "name": "Zuzuroh",
+    "category": "restaurant",
+    "lat": 12.5447624,
+    "lon": -70.0573566,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "Carniverous",
+    "category": "restaurant",
+    "lat": 12.5526087,
+    "lon": -70.0448282,
+    "tags": {}
+  },
+  {
+    "name": "Windows On Aruba",
+    "category": "restaurant",
+    "lat": 12.5373324,
+    "lon": -70.0568721,
+    "tags": {}
+  },
+  {
+    "name": "Mulligan's",
+    "category": "restaurant",
+    "lat": 12.5371995,
+    "lon": -70.0566514,
+    "tags": {}
+  },
+  {
+    "name": "Anytime Restaurant & Bar",
+    "category": "restaurant",
+    "lat": 12.5334896,
+    "lon": -70.0090461,
+    "tags": {}
+  },
+  {
+    "name": "Fei Peng Supermarket",
+    "category": "shop",
+    "lat": 12.5387307,
+    "lon": -70.0207722,
+    "tags": {}
+  },
+  {
+    "name": "Arepados",
+    "category": "restaurant",
+    "lat": 12.5198229,
+    "lon": -70.0225514,
+    "tags": {}
+  },
+  {
+    "name": "Hoi Sing Bar & Chinese Restaurant",
+    "category": "restaurant",
+    "lat": 12.4521618,
+    "lon": -69.9501163,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "Chris' Restaurant",
+    "category": "restaurant",
+    "lat": 12.4525714,
+    "lon": -69.9506252,
+    "tags": {
+      "cuisine": "regional"
+    }
+  },
+  {
+    "name": "Bambu Bar Restaurant",
+    "category": "restaurant",
+    "lat": 12.5426999,
+    "lon": -69.9946776,
+    "tags": {}
+  },
+  {
+    "name": "Komi Supermarket",
+    "category": "shop",
+    "lat": 12.4985243,
+    "lon": -69.9892497,
+    "tags": {}
+  },
+  {
+    "name": "Pepe Nacho",
+    "category": "restaurant",
+    "lat": 12.4995845,
+    "lon": -69.9956199,
+    "tags": {
+      "cuisine": "mexican"
+    }
+  },
+  {
+    "name": "KIIND Wellness Cafe",
+    "category": "restaurant",
+    "lat": 12.5461049,
+    "lon": -70.0300809,
+    "tags": {}
+  },
+  {
+    "name": "U Convenience store",
+    "category": "shop",
+    "lat": 12.5460257,
+    "lon": -70.0511469,
+    "tags": {}
+  },
+  {
+    "name": "Hoe Hin Supermarket",
+    "category": "shop",
+    "lat": 12.5611825,
+    "lon": -70.0241628,
+    "tags": {}
+  },
+  {
+    "name": "The Coffee House",
+    "category": "restaurant",
+    "lat": 12.523564,
+    "lon": -70.0298447,
+    "tags": {}
+  },
+  {
+    "name": "Kowloon",
+    "category": "restaurant",
+    "lat": 12.5215819,
+    "lon": -70.0371073,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "Tatami Sushi Bar",
+    "category": "restaurant",
+    "lat": 12.5259994,
+    "lon": -70.0459829,
+    "tags": {
+      "cuisine": "sushi"
+    }
+  },
+  {
+    "name": "Les Cappuchinas Cafe & Eaterie",
+    "category": "restaurant",
+    "lat": 12.528396,
+    "lon": -70.0352328,
+    "tags": {
+      "cuisine": "asian;breakfast;cake;coffee_shop",
+      "opening_hours": "Tu-Sa 08:30-16:30; Su 09:30-14:00"
+    }
+  },
+  {
+    "name": "Studio Murano Art",
+    "category": "restaurant",
+    "lat": 12.5350999,
+    "lon": -69.9778968,
+    "tags": {
+      "cuisine": "pizza",
+      "description": "DO SOMETHING DIFFERENT: Fusing together live Murano glass-blowing demonstrations, a restaurant of flavorful eats, and a gallery of iconic Aruba-inspired souvenirs for purchase.",
+      "opening_hours": "Mo 09:00-15:00; Tu-Su 09:00-16:00",
+      "website": "https://studiomuranoart.com/"
+    }
+  },
+  {
+    "name": "Casibari Cafe",
+    "category": "restaurant",
+    "lat": 12.5305543,
+    "lon": -69.9956581,
+    "tags": {}
+  },
+  {
+    "name": "Pizza Hut",
+    "category": "restaurant",
+    "lat": 12.5256624,
+    "lon": -69.9946713,
+    "tags": {
+      "brand": "Pizza Hut",
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Chang Xing",
+    "category": "shop",
+    "lat": 12.5306866,
+    "lon": -69.9998913,
+    "tags": {}
+  },
+  {
+    "name": "LionFish Snack Aruba",
+    "category": "restaurant",
+    "lat": 12.5316147,
+    "lon": -70.0051808,
+    "tags": {
+      "cuisine": "seafood",
+      "opening_hours": "Sa 12:00-19:30",
+      "website": "http://Thelionfishsnackaruba.com/"
+    }
+  },
+  {
+    "name": "Aqui Me Quedo",
+    "category": "restaurant",
+    "lat": 12.5210463,
+    "lon": -70.036226,
+    "tags": {
+      "cuisine": "latin_american"
+    }
+  },
+  {
+    "name": "Sandra's Bistro",
+    "category": "restaurant",
+    "lat": 12.5210268,
+    "lon": -70.0359481,
+    "tags": {
+      "cuisine": "coffee_shop"
+    }
+  },
+  {
+    "name": "Boy Ecury",
+    "category": "landmark",
+    "lat": 12.5142822,
+    "lon": -70.0327845,
+    "tags": {}
+  },
+  {
+    "name": "Italy in the world",
+    "category": "restaurant",
+    "lat": 12.5181636,
+    "lon": -70.035664,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "Plaza Betico Croes",
+    "category": "landmark",
+    "lat": 12.510264,
+    "lon": -70.0269613,
+    "tags": {}
+  },
+  {
+    "name": "Plaza Bolivar",
+    "category": "landmark",
+    "lat": 12.510422,
+    "lon": -70.0278389,
+    "tags": {}
+  },
+  {
+    "name": "Restaurant Anno 1877",
+    "category": "restaurant",
+    "lat": 12.5187497,
+    "lon": -70.0344756,
+    "tags": {
+      "cuisine": "french",
+      "opening_hours": "Mo-Sa 17:00-22:00",
+      "website": "https://www.restaurantanno1877.com/"
+    }
+  },
+  {
+    "name": "The Colorado Shack",
+    "category": "restaurant",
+    "lat": 12.4338544,
+    "lon": -69.8930616,
+    "tags": {
+      "description": "Fresh home made johnny cake, bowls, baked goodies, coffee and more.",
+      "website": "https://m.facebook.com/TheColoradoShackAUA/"
+    }
+  },
+  {
+    "name": "Divi Divi Tree",
+    "category": "landmark",
+    "lat": 12.5544595,
+    "lon": -70.0551005,
+    "tags": {}
+  },
+  {
+    "name": "Piazza Italia & Kono Pizza",
+    "category": "restaurant",
+    "lat": 12.5741793,
+    "lon": -70.0426577,
+    "tags": {
+      "cuisine": "pizza",
+      "website": "https://www.konopizzaaruba.com/"
+    }
+  },
+  {
+    "name": "Wilhelmina Restaurant",
+    "category": "restaurant",
+    "lat": 12.5180715,
+    "lon": -70.0319095,
+    "tags": {
+      "opening_hours": "Tu-Su 06:00-22:00",
+      "website": "https://www.wilhelminaaruba.com/"
+    }
+  },
+  {
+    "name": "Ting Wei supermarket",
+    "category": "shop",
+    "lat": 12.5863747,
+    "lon": -70.0364038,
+    "tags": {}
+  },
+  {
+    "name": "Heng SHENG",
+    "category": "shop",
+    "lat": 12.5436562,
+    "lon": -70.0215266,
+    "tags": {}
+  },
+  {
+    "name": "\u6eff\u6eff\u9910\u5ef3",
+    "category": "restaurant",
+    "lat": 12.5747545,
+    "lon": -70.0338013,
+    "tags": {}
+  },
+  {
+    "name": "Wei Ming",
+    "category": "shop",
+    "lat": 12.5620909,
+    "lon": -70.0243146,
+    "tags": {}
+  },
+  {
+    "name": "\u52dd\u5229\u9910\u5ef3",
+    "category": "restaurant",
+    "lat": 12.5689838,
+    "lon": -70.0420057,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "\u65b0\u5049\u5927\u9910\u5ef3",
+    "category": "restaurant",
+    "lat": 12.5648772,
+    "lon": -70.0364609,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "Lekker",
+    "category": "restaurant",
+    "lat": 12.5645176,
+    "lon": -70.0340599,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "NG's Supermarket",
+    "category": "shop",
+    "lat": 12.5383801,
+    "lon": -70.0307471,
+    "tags": {}
+  },
+  {
+    "name": "HUA RUN",
+    "category": "shop",
+    "lat": 12.5354832,
+    "lon": -70.0308246,
+    "tags": {}
+  },
+  {
+    "name": "Tomorrow",
+    "category": "shop",
+    "lat": 12.5334144,
+    "lon": -70.0413362,
+    "tags": {}
+  },
+  {
+    "name": "Wan li",
+    "category": "shop",
+    "lat": 12.5318768,
+    "lon": -70.0401487,
+    "tags": {}
+  },
+  {
+    "name": "YAMi YAMi",
+    "category": "restaurant",
+    "lat": 12.552511,
+    "lon": -70.0428397,
+    "tags": {}
+  },
+  {
+    "name": "SUN LEE",
+    "category": "shop",
+    "lat": 12.5351002,
+    "lon": -70.0400598,
+    "tags": {}
+  },
+  {
+    "name": "Caribbean Buffet Int. Cuisine",
+    "category": "restaurant",
+    "lat": 12.5488364,
+    "lon": -70.0520597,
+    "tags": {
+      "cuisine": "asian"
+    }
+  },
+  {
+    "name": "TUR DIA",
+    "category": "shop",
+    "lat": 12.5572267,
+    "lon": -70.0099325,
+    "tags": {}
+  },
+  {
+    "name": "Yu xia",
+    "category": "shop",
+    "lat": 12.5244863,
+    "lon": -70.0424504,
+    "tags": {}
+  },
+  {
+    "name": "Golden wok",
+    "category": "restaurant",
+    "lat": 12.5228978,
+    "lon": -70.0387831,
+    "tags": {}
+  },
+  {
+    "name": "Shopping Delinght Supermarket",
+    "category": "shop",
+    "lat": 12.531233,
+    "lon": -70.0403196,
+    "tags": {}
+  },
+  {
+    "name": "Hung lee",
+    "category": "shop",
+    "lat": 12.5262104,
+    "lon": -70.0399634,
+    "tags": {}
+  },
+  {
+    "name": "Universal Restaurant",
+    "category": "restaurant",
+    "lat": 12.5184062,
+    "lon": -70.0313323,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "Pacifico",
+    "category": "shop",
+    "lat": 12.5133362,
+    "lon": -70.0133207,
+    "tags": {}
+  },
+  {
+    "name": "Ways a",
+    "category": "shop",
+    "lat": 12.5079662,
+    "lon": -70.0060191,
+    "tags": {}
+  },
+  {
+    "name": "Prima Vera",
+    "category": "shop",
+    "lat": 12.5118081,
+    "lon": -70.0091337,
+    "tags": {}
+  },
+  {
+    "name": "Bo Wah Supermarket",
+    "category": "shop",
+    "lat": 12.5273235,
+    "lon": -70.0226164,
+    "tags": {}
+  },
+  {
+    "name": "Well done",
+    "category": "shop",
+    "lat": 12.5058556,
+    "lon": -69.9812556,
+    "tags": {}
+  },
+  {
+    "name": "Big Happy",
+    "category": "restaurant",
+    "lat": 12.4696862,
+    "lon": -69.9624801,
+    "tags": {}
+  },
+  {
+    "name": "Dream house",
+    "category": "restaurant",
+    "lat": 12.4503331,
+    "lon": -69.9214127,
+    "tags": {}
+  },
+  {
+    "name": "Today market",
+    "category": "shop",
+    "lat": 12.4411171,
+    "lon": -69.9096675,
+    "tags": {}
+  },
+  {
+    "name": "Lourdes Grotto",
+    "category": "landmark",
+    "lat": 12.4504094,
+    "lon": -69.9061364,
+    "tags": {}
+  },
+  {
+    "name": "The West Deck",
+    "category": "restaurant",
+    "lat": 12.5153622,
+    "lon": -70.0345839,
+    "tags": {
+      "cuisine": "barbecue;seafood"
+    }
+  },
+  {
+    "name": "Grand Victoria",
+    "category": "restaurant",
+    "lat": 12.5689387,
+    "lon": -70.0420193,
+    "tags": {}
+  },
+  {
+    "name": "UNICASA \u8d85\u5e02",
+    "category": "shop",
+    "lat": 12.5688179,
+    "lon": -70.0419483,
+    "tags": {}
+  },
+  {
+    "name": "Macamba's Tuintje",
+    "category": "restaurant",
+    "lat": 12.5317637,
+    "lon": -70.0089605,
+    "tags": {}
+  },
+  {
+    "name": "El Jard\u00edn de Los Sabores",
+    "category": "restaurant",
+    "lat": 12.5199853,
+    "lon": -70.0346336,
+    "tags": {
+      "description": "Platos t\u00edpicos Internacionales, Asados & Pastas Platos Vegetarianos. \u2022 Frutas \u2022 Postres & Helados",
+      "opening_hours": "Mo-Sa 07:30-18:00"
+    }
+  },
+  {
+    "name": "Cuba's Cooking",
+    "category": "restaurant",
+    "lat": 12.5172202,
+    "lon": -70.0365968,
+    "tags": {
+      "cuisine": "cuban"
+    }
+  },
+  {
+    "name": "Yemanja Woodfired Grill",
+    "category": "restaurant",
+    "lat": 12.5188832,
+    "lon": -70.0366038,
+    "tags": {
+      "cuisine": "grill"
+    }
+  },
+  {
+    "name": "Pizza Hut",
+    "category": "restaurant",
+    "lat": 12.5207404,
+    "lon": -70.0406434,
+    "tags": {
+      "brand": "Pizza Hut",
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "E Sushi Shap",
+    "category": "restaurant",
+    "lat": 12.5427937,
+    "lon": -70.0207816,
+    "tags": {
+      "cuisine": "sushi"
+    }
+  },
+  {
+    "name": "Tres Trapi",
+    "category": "beach",
+    "lat": 12.6024171,
+    "lon": -70.0513149,
+    "tags": {}
+  },
+  {
+    "name": "Oorlogsmonument",
+    "category": "landmark",
+    "lat": 12.5122594,
+    "lon": -70.0302664,
+    "tags": {}
+  },
+  {
+    "name": "Monument Schutterij en Vrijwilligerskorps",
+    "category": "landmark",
+    "lat": 12.513092,
+    "lon": -70.0306017,
+    "tags": {}
+  },
+  {
+    "name": "Fresco",
+    "category": "restaurant",
+    "lat": 12.5154823,
+    "lon": -70.0362581,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "SOLE Bar & Grill",
+    "category": "restaurant",
+    "lat": 12.515375,
+    "lon": -70.0364781,
+    "tags": {}
+  },
+  {
+    "name": "To All Seamen",
+    "category": "landmark",
+    "lat": 12.5152266,
+    "lon": -70.0349395,
+    "tags": {}
+  },
+  {
+    "name": "Yuxia Supermarket",
+    "category": "shop",
+    "lat": 12.524475,
+    "lon": -70.0424732,
+    "tags": {}
+  },
+  {
+    "name": "Atlantis Submarines",
+    "category": "landmark",
+    "lat": 12.5189254,
+    "lon": -70.0389239,
+    "tags": {}
+  },
+  {
+    "name": "Ritz Ice cream & Snack",
+    "category": "restaurant",
+    "lat": 12.52482,
+    "lon": -70.0453261,
+    "tags": {}
+  },
+  {
+    "name": "MAROC Tapas",
+    "category": "restaurant",
+    "lat": 12.5181648,
+    "lon": -70.0318904,
+    "tags": {
+      "cuisine": "tapas",
+      "opening_hours": "Tu-Sa 06:00-23:00",
+      "website": "https://marocaruba.com/"
+    }
+  },
+  {
+    "name": "Iguana Joe's",
+    "category": "restaurant",
+    "lat": 12.5203021,
+    "lon": -70.0399631,
+    "tags": {}
+  },
+  {
+    "name": "Historical Cemetery",
+    "category": "landmark",
+    "lat": 12.5260117,
+    "lon": -70.0345493,
+    "tags": {}
+  },
+  {
+    "name": "Waka Waka Restaurant",
+    "category": "restaurant",
+    "lat": 12.5373011,
+    "lon": -70.0519431,
+    "tags": {}
+  },
+  {
+    "name": "The Kitchen Table by White",
+    "category": "restaurant",
+    "lat": 12.5601101,
+    "lon": -70.0542949,
+    "tags": {}
+  },
+  {
+    "name": "The Soprano's Piano bar",
+    "category": "restaurant",
+    "lat": 12.5695286,
+    "lon": -70.0446467,
+    "tags": {
+      "opening_hours": "Mo-Fr,Su 17:00-01:00; Sa 17:00-02:00",
+      "website": "http://www.sopranospianobararuba.com/"
+    }
+  },
+  {
+    "name": "Casa Tua - Palm Beach",
+    "category": "restaurant",
+    "lat": 12.5695758,
+    "lon": -70.0446982,
+    "tags": {
+      "cuisine": "italian;pizza",
+      "opening_hours": "Mo-Su 17:00-23:00",
+      "website": "https://casatuaaruba.com/"
+    }
+  },
+  {
+    "name": "Lady Justice",
+    "category": "landmark",
+    "lat": 12.521303,
+    "lon": -70.0356221,
+    "tags": {}
+  },
+  {
+    "name": "Free Mason Monument",
+    "category": "landmark",
+    "lat": 12.5172535,
+    "lon": -70.0359226,
+    "tags": {}
+  },
+  {
+    "name": "Monumento 18 Di Maart",
+    "category": "landmark",
+    "lat": 12.5165944,
+    "lon": -70.0351656,
+    "tags": {}
+  },
+  {
+    "name": "Princes Wilhelmina Statue",
+    "category": "landmark",
+    "lat": 12.5159311,
+    "lon": -70.0354431,
+    "tags": {}
+  },
+  {
+    "name": "Don Jacinto",
+    "category": "restaurant",
+    "lat": 12.5236591,
+    "lon": -70.0302717,
+    "tags": {
+      "cuisine": "colombian"
+    }
+  },
+  {
+    "name": "Daniel Leo Bust",
+    "category": "landmark",
+    "lat": 12.5198717,
+    "lon": -70.0374762,
+    "tags": {}
+  },
+  {
+    "name": "Anne Frank Monument",
+    "category": "landmark",
+    "lat": 12.5162928,
+    "lon": -70.0355373,
+    "tags": {}
+  },
+  {
+    "name": "Bushiribana Gold Ruins",
+    "category": "landmark",
+    "lat": 12.553757,
+    "lon": -69.9766125,
+    "tags": {}
+  },
+  {
+    "name": "Tandoor The Indian Grill House",
+    "category": "restaurant",
+    "lat": 12.5688195,
+    "lon": -70.0443724,
+    "tags": {
+      "cuisine": "indian",
+      "opening_hours": "Mo-Su 18:00-22:00",
+      "website": "http://www.tandooraruba.com"
+    }
+  },
+  {
+    "name": "Palm Beach Divers",
+    "category": "landmark",
+    "lat": 12.5774145,
+    "lon": -70.0442579,
+    "tags": {
+      "opening_hours": "Mo-Sa 08:30-17:00",
+      "website": "https://www.palmbeachdiversaruba.com/"
+    }
+  },
+  {
+    "name": "Hadicurari Beach",
+    "category": "beach",
+    "lat": 12.5855575,
+    "lon": -70.0460837,
+    "tags": {}
+  },
+  {
+    "name": "Golden Dragon",
+    "category": "restaurant",
+    "lat": 12.5044783,
+    "lon": -70.0057331,
+    "tags": {}
+  },
+  {
+    "name": "Dragon Rich",
+    "category": "restaurant",
+    "lat": 12.5092556,
+    "lon": -70.0109998,
+    "tags": {}
+  },
+  {
+    "name": "Aruba Sunset sail",
+    "category": "landmark",
+    "lat": 12.5171936,
+    "lon": -70.0374818,
+    "tags": {}
+  },
+  {
+    "name": "Double Down sports bar & grill",
+    "category": "restaurant",
+    "lat": 12.5494642,
+    "lon": -70.0532337,
+    "tags": {
+      "cuisine": "american;burger",
+      "opening_hours": "Mo-Su 07:00-23:30",
+      "website": "https://www.eaglearuba.com/dining/double-down-sports-bar-grill"
+    }
+  },
+  {
+    "name": "Trinity Natural Bridge",
+    "category": "landmark",
+    "lat": 12.5379513,
+    "lon": -69.9506864,
+    "tags": {}
+  },
+  {
+    "name": "Atlantis Submarine Adventures Aruba",
+    "category": "landmark",
+    "lat": 12.5190244,
+    "lon": -70.0388625,
+    "tags": {
+      "website": "https://www.depalmtours.com/atlantis-submarines-expedition"
+    }
+  },
+  {
+    "name": "Hadicurari",
+    "category": "restaurant",
+    "lat": 12.5777864,
+    "lon": -70.0444923,
+    "tags": {
+      "cuisine": "seafood;steak_house",
+      "opening_hours": "Mo-Su 08:00-23:00",
+      "website": "https://www.hadicurari.com/"
+    }
+  },
+  {
+    "name": "Dragonfly",
+    "category": "restaurant",
+    "lat": 12.5697085,
+    "lon": -70.0446517,
+    "tags": {
+      "cuisine": "asian",
+      "opening_hours": "Mo-Th,Su 16:00-23:00; Fr-Sa 16:00-01:00",
+      "website": "http://www.dragonflyaruba.com/"
+    }
+  },
+  {
+    "name": "Fishes & More",
+    "category": "restaurant",
+    "lat": 12.5696597,
+    "lon": -70.0446621,
+    "tags": {
+      "opening_hours": "Mo-Su 16:00-23:00",
+      "website": "https://www.fishesandmore.com/"
+    }
+  },
+  {
+    "name": "Nos Clubhuis",
+    "category": "restaurant",
+    "lat": 12.5778588,
+    "lon": -70.0445552,
+    "tags": {
+      "opening_hours": "Mo-Su 10:00-22:00",
+      "website": "https://www.nosclubhuisaruba.com/"
+    }
+  },
+  {
+    "name": "MooMba Beach",
+    "category": "restaurant",
+    "lat": 12.5754471,
+    "lon": -70.0447351,
+    "tags": {
+      "opening_hours": "Mo-Su 08:00-23:00",
+      "website": "https://www.moombabeach.com/"
+    }
+  },
+  {
+    "name": "Tango Argentine Grill",
+    "category": "restaurant",
+    "lat": 12.5697585,
+    "lon": -70.0446501,
+    "tags": {
+      "opening_hours": "Mo-Su 16:00-23:00",
+      "website": "https://www.tangoaruba.com/"
+    }
+  },
+  {
+    "name": "Pizza Bob's",
+    "category": "restaurant",
+    "lat": 12.5412729,
+    "lon": -70.0610458,
+    "tags": {
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Azzurro Ristorante Italiano",
+    "category": "restaurant",
+    "lat": 12.5735576,
+    "lon": -70.0457014,
+    "tags": {
+      "cuisine": "italian",
+      "opening_hours": "Mo-Su 11:00-23:00",
+      "website": "https://www.giannisgroup.com/"
+    }
+  },
+  {
+    "name": "Eduardo's Beach Shack",
+    "category": "restaurant",
+    "lat": 12.573254,
+    "lon": -70.0458649,
+    "tags": {}
+  },
+  {
+    "name": "food truck",
+    "category": "restaurant",
+    "lat": 12.5499609,
+    "lon": -70.0569256,
+    "tags": {}
+  },
+  {
+    "name": "Big Mama Grill",
+    "category": "restaurant",
+    "lat": 12.4133131,
+    "lon": -69.8789299,
+    "tags": {
+      "website": "https://www.facebook.com/bigmamagrill/"
+    }
+  },
+  {
+    "name": "the coffee table",
+    "category": "restaurant",
+    "lat": 12.5261066,
+    "lon": -70.0465384,
+    "tags": {}
+  },
+  {
+    "name": "Dushi Bagel & Burger",
+    "category": "restaurant",
+    "lat": 12.5734283,
+    "lon": -70.044725,
+    "tags": {}
+  },
+  {
+    "name": "Que Pasa",
+    "category": "restaurant",
+    "lat": 12.5186733,
+    "lon": -70.0351482,
+    "tags": {
+      "opening_hours": "Mo-Su 17:00-23:00",
+      "website": "https://www.quepasaaruba.com/"
+    }
+  },
+  {
+    "name": "Quinta del Carmen",
+    "category": "restaurant",
+    "lat": 12.5520268,
+    "lon": -70.0463636,
+    "tags": {
+      "website": "https://quintadelcarmen.com/"
+    }
+  },
+  {
+    "name": "O'Niel Caribbean Kitchen",
+    "category": "restaurant",
+    "lat": 12.4351055,
+    "lon": -69.9097075,
+    "tags": {
+      "cuisine": "caribbean",
+      "opening_hours": "Tu-Sa 12:00-20:00; Su 11:00-17:00"
+    }
+  },
+  {
+    "name": "El Chalan",
+    "category": "restaurant",
+    "lat": 12.5190299,
+    "lon": -70.0286508,
+    "tags": {
+      "cuisine": "peruvian"
+    }
+  },
+  {
+    "name": "Carbon De Palo",
+    "category": "restaurant",
+    "lat": 12.5385349,
+    "lon": -70.045558,
+    "tags": {
+      "cuisine": "international;local",
+      "opening_hours": "Mo-Th 10:00-15:00; Fr-Sa 10:00-01:00; Su 10:00-18:00",
+      "website": "http://www.carbondepalo.com"
+    }
+  },
+  {
+    "name": "Le Petit Cafe",
+    "category": "restaurant",
+    "lat": 12.5727689,
+    "lon": -70.0448016,
+    "tags": {
+      "cuisine": "international;caribbean;regional;steak_house;seafood",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "name": "Tatichi Snack Take Away",
+    "category": "restaurant",
+    "lat": 12.4904593,
+    "lon": -70.0034508,
+    "tags": {
+      "cuisine": "local",
+      "opening_hours": "Mo-Fr 06:30-14:00; Sa 07:00-13:30"
+    }
+  },
+  {
+    "name": "Noord Supermarket & Carniceria",
+    "category": "shop",
+    "lat": 12.5793445,
+    "lon": -70.0353013,
+    "tags": {}
+  },
+  {
+    "name": "Mauchi Smoothies",
+    "category": "restaurant",
+    "lat": 12.4536679,
+    "lon": -69.9520888,
+    "tags": {}
+  },
+  {
+    "name": "Bistro de Suikertuin",
+    "category": "restaurant",
+    "lat": 12.5182938,
+    "lon": -70.0327392,
+    "tags": {
+      "cuisine": "dutch",
+      "opening_hours": "Mo-Fr 11:00-22:00; Sa 10:00-22:00",
+      "website": "https://www.desuikertuin.com/"
+    }
+  },
+  {
+    "name": "Beach entrance",
+    "category": "landmark",
+    "lat": 12.5669713,
+    "lon": -70.0462174,
+    "tags": {}
+  },
+  {
+    "name": "Kulture Cafe",
+    "category": "restaurant",
+    "lat": 12.4346402,
+    "lon": -69.9092542,
+    "tags": {
+      "cuisine": "coffee_shop;juice;breakfast",
+      "opening_hours": "Mo-Tu, Th 07:00-19:00; Fr-Sa 07:00-22:00; Su 12:00-22:00"
+    }
+  },
+  {
+    "name": "Red Fish",
+    "category": "restaurant",
+    "lat": 12.5407651,
+    "lon": -70.0525647,
+    "tags": {}
+  },
+  {
+    "name": "Zona Simple Cafe",
+    "category": "restaurant",
+    "lat": 12.5420214,
+    "lon": -70.0194289,
+    "tags": {
+      "opening_hours": "Mo-Su 08:30-18:00"
+    }
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.442447,
+    "lon": -69.8932746,
+    "tags": {}
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.4416443,
+    "lon": -69.8925414,
+    "tags": {}
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.4410482,
+    "lon": -69.8919414,
+    "tags": {}
+  },
+  {
+    "name": "Geschutsopstelling",
+    "category": "landmark",
+    "lat": 12.4189249,
+    "lon": -69.8692767,
+    "tags": {}
+  },
+  {
+    "name": "Dos Playa",
+    "category": "landmark",
+    "lat": 12.5049385,
+    "lon": -69.9179605,
+    "tags": {}
+  },
+  {
+    "name": "Ellioti\u2019s Ristorante Italiano",
+    "category": "restaurant",
+    "lat": 12.5413563,
+    "lon": -70.0610251,
+    "tags": {
+      "cuisine": "italian",
+      "opening_hours": "Mo-Sa 17:30-22:00"
+    }
+  },
+  {
+    "name": "Driftwood Restaurant",
+    "category": "restaurant",
+    "lat": 12.5194822,
+    "lon": -70.0359112,
+    "tags": {
+      "opening_hours": "Mo-Sa 17:00-22:30",
+      "website": "https://www.driftwoodaruba.com/"
+    }
+  },
+  {
+    "name": "Aqua Grill",
+    "category": "restaurant",
+    "lat": 12.5696054,
+    "lon": -70.0436216,
+    "tags": {
+      "cuisine": "seafood",
+      "website": "https://www.aqua-grill.com/"
+    }
+  },
+  {
+    "name": "Gasparito Restaurant",
+    "category": "restaurant",
+    "lat": 12.5619062,
+    "lon": -70.0414703,
+    "tags": {}
+  },
+  {
+    "name": "Garden Fresh Cafe",
+    "category": "restaurant",
+    "lat": 12.5734339,
+    "lon": -70.0448483,
+    "tags": {
+      "opening_hours": "Mo-Su 08:00-21:00"
+    }
+  },
+  {
+    "name": "Cocodushi;Coco Dushi Gelato & Souvenirs",
+    "category": "restaurant",
+    "lat": 12.5783426,
+    "lon": -70.0350401,
+    "tags": {
+      "opening_hours": "Su, Tu-Th 11:00-22:00; Fr-Sa 11:00-23:00"
+    }
+  },
+  {
+    "name": "Marhaba Lebanese Restaurant",
+    "category": "restaurant",
+    "lat": 12.5784123,
+    "lon": -70.0350568,
+    "tags": {
+      "opening_hours": "Tu-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 09:00-15:00"
+    }
+  },
+  {
+    "name": "Happy Arubian Kitchen",
+    "category": "restaurant",
+    "lat": 12.447929,
+    "lon": -69.9394357,
+    "tags": {}
+  },
+  {
+    "name": "macs Panini",
+    "category": "restaurant",
+    "lat": 12.5642178,
+    "lon": -70.0349251,
+    "tags": {}
+  },
+  {
+    "name": "Lucky Luciano",
+    "category": "restaurant",
+    "lat": 12.5649413,
+    "lon": -70.0383274,
+    "tags": {}
+  },
+  {
+    "name": "PIZZA ITALIA",
+    "category": "restaurant",
+    "lat": 12.5664074,
+    "lon": -70.0395537,
+    "tags": {
+      "cuisine": "pizza"
+    }
+  },
+  {
+    "name": "Bavaria",
+    "category": "restaurant",
+    "lat": 12.5693726,
+    "lon": -70.0422876,
+    "tags": {}
+  },
+  {
+    "name": "La Fonda",
+    "category": "restaurant",
+    "lat": 12.5664492,
+    "lon": -70.0396296,
+    "tags": {}
+  },
+  {
+    "name": "Yum Yums",
+    "category": "restaurant",
+    "lat": 12.6136646,
+    "lon": -70.0518231,
+    "tags": {}
+  },
+  {
+    "name": "Nourish Cafe",
+    "category": "restaurant",
+    "lat": 12.5641152,
+    "lon": -70.0354654,
+    "tags": {}
+  },
+  {
+    "name": "sweet peppers",
+    "category": "restaurant",
+    "lat": 12.5738959,
+    "lon": -70.0443151,
+    "tags": {}
+  },
+  {
+    "name": "The lazy turtle",
+    "category": "restaurant",
+    "lat": 12.5740323,
+    "lon": -70.0441167,
+    "tags": {}
+  },
+  {
+    "name": "Hostaria da Vittorio",
+    "category": "restaurant",
+    "lat": 12.5707014,
+    "lon": -70.043626,
+    "tags": {}
+  },
+  {
+    "name": "Iguana Cantina",
+    "category": "restaurant",
+    "lat": 12.5742652,
+    "lon": -70.0443066,
+    "tags": {}
+  },
+  {
+    "name": "T. G. I. Fridays",
+    "category": "restaurant",
+    "lat": 12.5743577,
+    "lon": -70.04374,
+    "tags": {}
+  },
+  {
+    "name": "Kalin's",
+    "category": "restaurant",
+    "lat": 12.5739344,
+    "lon": -70.0426709,
+    "tags": {
+      "cuisine": "mexican"
+    }
+  },
+  {
+    "name": "La Braise",
+    "category": "restaurant",
+    "lat": 12.5750817,
+    "lon": -70.0436516,
+    "tags": {
+      "cuisine": "grill"
+    }
+  },
+  {
+    "name": "Kamini\u2019s Kitchen",
+    "category": "restaurant",
+    "lat": 12.4354476,
+    "lon": -69.8872042,
+    "tags": {
+      "cuisine": "caribbean",
+      "opening_hours": "We-Mo 12:00-21:00; Tu off",
+      "website": "https://www.visitaruba.com/getPage.do?page=kaminis-kitchen-aruba"
+    }
+  },
+  {
+    "name": "Arepados Bar Cafe Aruba",
+    "category": "restaurant",
+    "lat": 12.5124403,
+    "lon": -70.0218459,
+    "tags": {
+      "cuisine": "spanish;tea;pancake;breakfast;international;coffee_shop;local",
+      "opening_hours": "Mo-Sa 08:00-14:00; Su 08:00-12:00"
+    }
+  },
+  {
+    "name": "Ricarepa Restaurant",
+    "category": "restaurant",
+    "lat": 12.5421742,
+    "lon": -70.0195947,
+    "tags": {
+      "cuisine": "international"
+    }
+  },
+  {
+    "name": "de bontekoe",
+    "category": "restaurant",
+    "lat": 12.5221502,
+    "lon": -70.0361572,
+    "tags": {}
+  },
+  {
+    "name": "Tanki di Awa",
+    "category": "landmark",
+    "lat": 12.5220264,
+    "lon": -70.0372912,
+    "tags": {}
+  },
+  {
+    "name": "Hanchi Kalki",
+    "category": "landmark",
+    "lat": 12.521603,
+    "lon": -70.0383922,
+    "tags": {}
+  },
+  {
+    "name": "Hanchi Piscado",
+    "category": "landmark",
+    "lat": 12.5220731,
+    "lon": -70.0382871,
+    "tags": {}
+  },
+  {
+    "name": "Hanchi Construccion",
+    "category": "landmark",
+    "lat": 12.5226587,
+    "lon": -70.0375481,
+    "tags": {}
+  },
+  {
+    "name": "Padu Lampe, Rufo Wever and Hubert Lio Booi",
+    "category": "landmark",
+    "lat": 12.5185118,
+    "lon": -70.0363238,
+    "tags": {}
+  },
+  {
+    "name": "The Old Fisherman",
+    "category": "restaurant",
+    "lat": 12.5213955,
+    "lon": -70.041347,
+    "tags": {
+      "cuisine": "seafood"
+    }
+  },
+  {
+    "name": "E Sushi Shap",
+    "category": "restaurant",
+    "lat": 12.5427821,
+    "lon": -70.0207264,
+    "tags": {
+      "cuisine": "sushi",
+      "opening_hours": "Mo-Fr 11:00-14:00,17:30-22:30; Sa 12:00-15:00,17:30-22:30; Su 17:00-22:00",
+      "website": "http://esushishap.com"
+    }
+  },
+  {
+    "name": "Atlantis Submarines",
+    "category": "landmark",
+    "lat": 12.5188787,
+    "lon": -70.0388951,
+    "tags": {}
+  },
+  {
+    "name": "Ling's Restaurant",
+    "category": "restaurant",
+    "lat": 12.5668763,
+    "lon": -70.0356986,
+    "tags": {
+      "cuisine": "chinese"
+    }
+  },
+  {
+    "name": "Jolly Pirate's",
+    "category": "landmark",
+    "lat": 12.5775819,
+    "lon": -70.0445048,
+    "tags": {}
+  },
+  {
+    "name": "Joe's Island kitchen",
+    "category": "restaurant",
+    "lat": 12.5746586,
+    "lon": -70.0431132,
+    "tags": {}
+  },
+  {
+    "name": "The Hub Cafe",
+    "category": "restaurant",
+    "lat": 12.5737482,
+    "lon": -70.0424654,
+    "tags": {
+      "cuisine": "coffee_shop;sandwich;pasta;tea;cake",
+      "opening_hours": "Mo-Th 16:00-23:00; Fr-Sa 16:00-00:00; Su 14:00-23:00",
+      "website": "https://www.thehubaruba.com/"
+    }
+  },
+  {
+    "name": "BubbleBee Aruba",
+    "category": "restaurant",
+    "lat": 12.5742789,
+    "lon": -70.0440868,
+    "tags": {
+      "cuisine": "bubble_tea",
+      "opening_hours": "Mo-Th 16:00-23:00; Fr-Sa 16:00-00:00; Su 14:00-23:00",
+      "website": "https://www.bubblebeearuba.com/"
+    }
+  },
+  {
+    "name": "Fontijn",
+    "category": "landmark",
+    "lat": 12.499996,
+    "lon": -69.9087603,
+    "tags": {}
+  },
+  {
+    "name": "Bohemian bar and restaurant",
+    "category": "restaurant",
+    "lat": 12.5692915,
+    "lon": -70.0452447,
+    "tags": {}
+  },
+  {
+    "name": "Stichting Monumentenfonds Aruba",
+    "category": "landmark",
+    "lat": 12.5134168,
+    "lon": -70.0234537,
+    "tags": {}
+  },
+  {
+    "name": "Cafe Abrasso",
+    "category": "restaurant",
+    "lat": 12.5036707,
+    "lon": -70.0073888,
+    "tags": {}
+  },
+  {
+    "name": "Tatichi Snack Take Away",
+    "category": "restaurant",
+    "lat": 12.490527,
+    "lon": -70.0035677,
+    "tags": {
+      "cuisine": "seafood;chicken;fish_and_chips;sandwich;coffee_shop;local;barbecue;caribbean;burger;pasta;fish;international;breakfast;grill",
+      "opening_hours": "Mo-Fr 06:30-14:00; Sa 07:30-13:30"
+    }
+  },
+  {
+    "name": "Sasariwichi",
+    "category": "landmark",
+    "lat": 12.6192246,
+    "lon": -70.0479951,
+    "tags": {}
+  },
+  {
+    "name": "Arikok National Park",
+    "category": "landmark",
+    "lat": 12.4996859,
+    "lon": -69.94851,
+    "tags": {}
+  },
+  {
+    "name": "LG Smith Steak & Chophouse",
+    "category": "restaurant",
+    "lat": 12.5191962,
+    "lon": -70.0382306,
+    "tags": {
+      "cuisine": "steak_house",
+      "opening_hours": "Mo-Su 18:00-23:00"
+    }
+  },
+  {
+    "name": "Aquarius",
+    "category": "restaurant",
+    "lat": 12.5190277,
+    "lon": -70.0378935,
+    "tags": {
+      "cuisine": "international;seafood;buffet;a_la_carte",
+      "opening_hours": "Mo-Fr 06:30-10:45,11:45-15:00,17:00-23:00; Sa,Su 06:30-10:45,11:45-16:00,17:00-23:00"
+    }
+  },
+  {
+    "name": "Taste My Aruba",
+    "category": "restaurant",
+    "lat": 12.5190395,
+    "lon": -70.0367213,
+    "tags": {}
+  },
+  {
+    "name": "SeaSalt",
+    "category": "restaurant",
+    "lat": 12.5170552,
+    "lon": -70.0368933,
+    "tags": {
+      "cuisine": "international"
+    }
+  },
+  {
+    "name": "One Happy Bowl - Healthy Food Caf\u00e9",
+    "category": "restaurant",
+    "lat": 12.5166732,
+    "lon": -70.0371657,
+    "tags": {
+      "website": "https://onehappybowl.com"
+    }
+  },
+  {
+    "name": "Grand Fish",
+    "category": "restaurant",
+    "lat": 12.5431884,
+    "lon": -70.052207,
+    "tags": {
+      "cuisine": "seafood"
+    }
+  },
+  {
+    "name": "Yang Ming",
+    "category": "restaurant",
+    "lat": 12.5428611,
+    "lon": -70.0524202,
+    "tags": {
+      "cuisine": "barbecue;korean;sushi"
+    }
+  },
+  {
+    "name": "Palms",
+    "category": "restaurant",
+    "lat": 12.5721811,
+    "lon": -70.0461877,
+    "tags": {}
+  },
+  {
+    "name": "Blackstone Beach",
+    "category": "landmark",
+    "lat": 12.5382155,
+    "lon": -69.9500181,
+    "tags": {}
+  },
+  {
+    "name": "Tripod Bridge",
+    "category": "landmark",
+    "lat": 12.5380529,
+    "lon": -69.9506959,
+    "tags": {}
+  },
+  {
+    "name": "Small Natural Bridge",
+    "category": "landmark",
+    "lat": 12.5588712,
+    "lon": -69.9877807,
+    "tags": {}
+  },
+  {
+    "name": "Seroe Colorado Natural Bridge",
+    "category": "landmark",
+    "lat": 12.4204194,
+    "lon": -69.867323,
+    "tags": {}
+  },
+  {
+    "name": "Renaissance Market place",
+    "category": "landmark",
+    "lat": 12.5171457,
+    "lon": -70.0366869,
+    "tags": {}
+  },
+  {
+    "name": "Manchebo Beach",
+    "category": "beach",
+    "lat": 12.5401926,
+    "lon": -70.0635498,
+    "tags": {}
+  },
+  {
+    "name": "Paseo Herencia Mall",
+    "category": "shop",
+    "lat": 12.5738729,
+    "lon": -70.0437913,
+    "tags": {}
+  },
+  {
+    "name": "New Small Natural Pool",
+    "category": "landmark",
+    "lat": 12.5526498,
+    "lon": -69.9745269,
+    "tags": {}
+  },
+  {
+    "name": "Santo Largo Beach (Savaneta Beach)",
+    "category": "beach",
+    "lat": 12.4508741,
+    "lon": -69.9542773,
+    "tags": {}
+  },
+  {
+    "name": "Red Parrot",
+    "category": "restaurant",
+    "lat": 12.5375909,
+    "lon": -70.0603571,
+    "tags": {}
+  },
+  {
+    "name": "Paparazzi",
+    "category": "restaurant",
+    "lat": 12.5336642,
+    "lon": -70.0569572,
+    "tags": {
+      "cuisine": "italian"
+    }
+  },
+  {
+    "name": "purelime",
+    "category": "restaurant",
+    "lat": 12.5379249,
+    "lon": -70.0604557,
+    "tags": {}
+  },
+  {
+    "name": "Pelican Terrace",
+    "category": "restaurant",
+    "lat": 12.5377073,
+    "lon": -70.0606478,
+    "tags": {}
+  },
+  {
+    "name": "Divi Beach",
+    "category": "landmark",
+    "lat": 12.5374317,
+    "lon": -70.0605455,
+    "tags": {}
+  },
+  {
+    "name": "Nanki",
+    "category": "beach",
+    "lat": 12.418766,
+    "lon": -69.8855426,
+    "tags": {}
+  },
+  {
+    "name": "DushiBowl",
+    "category": "landmark",
+    "lat": 12.5744215,
+    "lon": -70.0427138,
+    "tags": {
+      "opening_hours": "Su-Th 16:00-23:00; Fr-Sa 16:00-00:00"
+    }
+  },
+  {
+    "name": "Gold smelter Ruins",
+    "category": "landmark",
+    "lat": 12.4834671,
+    "lon": -69.9732721,
+    "tags": {}
+  },
+  {
+    "name": "Monument Schutterij en Burgerwacht Aruba",
+    "category": "landmark",
+    "lat": 12.5069031,
+    "lon": -70.0087618,
+    "tags": {}
+  },
+  {
+    "name": "Dynamite storage",
+    "category": "landmark",
+    "lat": 12.4144978,
+    "lon": -69.8779916,
+    "tags": {}
+  },
+  {
+    "name": "California",
+    "category": "landmark",
+    "lat": 12.6232643,
+    "lon": -70.0440699,
+    "tags": {}
+  },
+  {
+    "name": "Ban Mondjes Snack",
+    "category": "restaurant",
+    "lat": 12.5314751,
+    "lon": -70.0386591,
+    "tags": {}
+  },
+  {
+    "name": "Tony's Take Away",
+    "category": "restaurant",
+    "lat": 12.437004,
+    "lon": -69.8896765,
+    "tags": {}
+  },
+  {
+    "name": "Love cafe",
+    "category": "restaurant",
+    "lat": 12.529041,
+    "lon": -69.9942852,
+    "tags": {}
+  },
+  {
+    "name": "Benihana",
+    "category": "restaurant",
+    "lat": 12.5687741,
+    "lon": -70.0438459,
+    "tags": {
+      "brand": "Benihana",
+      "cuisine": "japanese;teppanyaki;steak",
+      "opening_hours": "Mo-Su 11:30-23:00"
+    }
+  },
+  {
+    "name": "Hooters",
+    "category": "restaurant",
+    "lat": 12.5688271,
+    "lon": -70.0440209,
+    "tags": {
+      "brand": "Hooters",
+      "cuisine": "burger",
+      "opening_hours": "Mo-Su 11:00-23:00",
+      "website": "https://www.hooters.com/locations/40110-aruba"
+    }
+  },
+  {
+    "name": "Delphi Watersports",
+    "category": "landmark",
+    "lat": 12.5719249,
+    "lon": -70.0465327,
+    "tags": {
+      "opening_hours": "Mo-Su 09:00-18:00"
+    }
+  },
+  {
+    "name": "Starbucks",
+    "category": "restaurant",
+    "lat": 12.5191061,
+    "lon": -70.0374683,
+    "tags": {
+      "brand": "Starbucks",
+      "cuisine": "coffee_shop",
+      "website": "https://www.starbucks.com/"
+    }
+  },
+  {
+    "name": "Miralamar",
+    "category": "landmark",
+    "lat": 12.494717,
+    "lon": -69.9453225,
+    "tags": {}
+  },
+  {
+    "name": "Sero Largo",
+    "category": "landmark",
+    "lat": 12.4843603,
+    "lon": -69.947352,
+    "tags": {}
+  },
+  {
+    "name": "Dynamite storage",
+    "category": "landmark",
+    "lat": 12.414773,
+    "lon": -69.8739344,
+    "tags": {}
+  },
+  {
+    "name": "I love Aruba sign",
+    "category": "landmark",
+    "lat": 12.5182673,
+    "lon": -70.0372025,
+    "tags": {}
+  },
+  {
+    "name": "se\u00f1or burrito",
+    "category": "restaurant",
+    "lat": 12.5461133,
+    "lon": -70.051788,
+    "tags": {}
+  },
+  {
+    "name": "Old Tree at beach",
+    "category": "landmark",
+    "lat": 12.6190634,
+    "lon": -70.0584473,
+    "tags": {}
+  },
+  {
+    "name": "cool platform beach",
+    "category": "landmark",
+    "lat": 12.4804755,
+    "lon": -69.9910274,
+    "tags": {}
+  },
+  {
+    "name": "Fish House Island Bar and Restaurants",
+    "category": "restaurant",
+    "lat": 12.4985014,
+    "lon": -70.0172614,
+    "tags": {}
+  },
+  {
+    "name": "Ritual Coffee Culture",
+    "category": "restaurant",
+    "lat": 12.5826076,
+    "lon": -70.0438268,
+    "tags": {}
+  },
+  {
+    "name": "Casa Nonna",
+    "category": "restaurant",
+    "lat": 12.5829703,
+    "lon": -70.0440779,
+    "tags": {}
+  },
+  {
+    "name": "BLT Steak",
+    "category": "restaurant",
+    "lat": 12.5821335,
+    "lon": -70.0441409,
+    "tags": {}
+  },
+  {
+    "name": "Mama's Food Truck",
+    "category": "restaurant",
+    "lat": 12.5499809,
+    "lon": -70.0567625,
+    "tags": {}
+  },
+  {
+    "name": "Passions on the Beach",
+    "category": "restaurant",
+    "lat": 12.5539012,
+    "lon": -70.0550382,
+    "tags": {
+      "opening_hours": "Mo-Su 11:00-23:00"
+    }
+  },
+  {
+    "name": "Northern Loop",
+    "category": "landmark",
+    "lat": 12.5003031,
+    "lon": -69.952683,
+    "tags": {}
+  },
+  {
+    "name": "Passions on the Beach",
+    "category": "restaurant",
+    "lat": 12.5539142,
+    "lon": -70.0550602,
+    "tags": {
+      "opening_hours": "Mo-Su 11:00-22:00"
+    }
+  },
+  {
+    "name": "Frenchman's Pass",
+    "category": "landmark",
+    "lat": 12.4857762,
+    "lon": -69.9728575,
+    "tags": {}
+  },
+  {
+    "name": "Playa Azul",
+    "category": "landmark",
+    "lat": 12.5618689,
+    "lon": -70.0544215,
+    "tags": {}
+  },
+  {
+    "name": "Super Food",
+    "category": "shop",
+    "lat": 12.5523322,
+    "lon": -70.0507987,
+    "tags": {
+      "opening_hours": "Mo-Sa 07:00-20:00; Su 09:00-18:00",
+      "website": "https://www.superfoodaruba.com/"
+    }
+  },
+  {
+    "name": "Grandiso Sopi Seafood Mix",
+    "category": "restaurant",
+    "lat": 12.499927,
+    "lon": -69.9688008,
+    "tags": {}
+  },
+  {
+    "name": "Gelatissimo Corner",
+    "category": "restaurant",
+    "lat": 12.5680883,
+    "lon": -70.0452379,
+    "tags": {
+      "opening_hours": "Mo-Su 17:00-23:00"
+    }
+  },
+  {
+    "name": "P.F Chang's",
+    "category": "restaurant",
+    "lat": 12.5441262,
+    "lon": -70.0538131,
+    "tags": {
+      "cuisine": "asian"
+    }
+  },
+  {
+    "name": "Starbucks",
+    "category": "restaurant",
+    "lat": 12.5440011,
+    "lon": -70.0540098,
+    "tags": {
+      "brand": "Starbucks",
+      "cuisine": "coffee_shop"
+    }
+  },
+  {
+    "name": "BubbleBee Aruba",
+    "category": "restaurant",
+    "lat": 12.5742802,
+    "lon": -70.0441124,
+    "tags": {
+      "cuisine": "bubble_tea",
+      "opening_hours": "Mo-Th 15:00-22:00; Fr-Su 15:00-23:00",
+      "website": "https://www.bubblebeearuba.com/"
+    }
+  },
+  {
+    "name": "Lima Bistro",
+    "category": "restaurant",
+    "lat": 12.5189361,
+    "lon": -70.040934,
+    "tags": {
+      "cuisine": "international;peruvian",
+      "opening_hours": "Mo-Sa 17:30-22:30"
+    }
+  },
+  {
+    "name": "Tradewinds Coffee Spot Ponton",
+    "category": "restaurant",
+    "lat": 12.5314967,
+    "lon": -70.0314694,
+    "tags": {}
+  },
+  {
+    "name": "Olive Garden",
+    "category": "restaurant",
+    "lat": 12.5437139,
+    "lon": -70.0540177,
+    "tags": {
+      "brand": "Olive Garden",
+      "cuisine": "italian",
+      "website": "https://olivegarden.aw/"
+    }
+  },
+  {
+    "name": "KOAL Restaurant",
+    "category": "restaurant",
+    "lat": 12.5193733,
+    "lon": -70.0339996,
+    "tags": {
+      "cuisine": "fine_dining",
+      "website": "https://koalrestaurant.com/"
+    }
+  },
+  {
+    "name": "Neighba",
+    "category": "restaurant",
+    "lat": 12.4372193,
+    "lon": -69.9141986,
+    "tags": {
+      "opening_hours": "Mo,We,Th 17:00-23:00; Fr,Sa 17:00-01:00; Su 11:00-23:00",
+      "website": "https://www.neighbagroup.com/"
+    }
+  },
+  {
+    "name": "O's Tavern",
+    "category": "restaurant",
+    "lat": 12.5385388,
+    "lon": -70.0132875,
+    "tags": {
+      "opening_hours": "Mo-Sa 11:00-01:00"
+    }
+  },
+  {
+    "name": "Cafe112",
+    "category": "restaurant",
+    "lat": 12.5306506,
+    "lon": -70.0280505,
+    "tags": {
+      "opening_hours": "Mo-Su 09:00-20:00"
+    }
+  },
+  {
+    "name": "Pepito take away",
+    "category": "restaurant",
+    "lat": 12.5341604,
+    "lon": -70.004626,
+    "tags": {}
+  },
+  {
+    "name": "Restaurant Nusa",
+    "category": "restaurant",
+    "lat": 12.522233,
+    "lon": -70.0360274,
+    "tags": {}
+  },
+  {
+    "name": "Restaurant NUSA",
+    "category": "restaurant",
+    "lat": 12.5222231,
+    "lon": -70.036023,
+    "tags": {
+      "cuisine": "indian;indonesian",
+      "opening_hours": "Mo-Su 16:00-00:00",
+      "website": "https://www.nusa.aw/"
+    }
+  },
+  {
+    "name": "Fresh FM 104.3",
+    "category": "landmark",
+    "lat": 12.5206125,
+    "lon": -70.017281,
+    "tags": {}
+  },
+  {
+    "name": "Baby beach",
+    "category": "beach",
+    "lat": 12.4136736,
+    "lon": -69.8792954,
+    "tags": {}
+  },
+  {
+    "name": "Snorkeling",
+    "category": "landmark",
+    "lat": 12.4125607,
+    "lon": -69.8751759,
+    "tags": {}
+  },
+  {
+    "name": "Organic Bodega Cafe",
+    "category": "restaurant",
+    "lat": 12.550407,
+    "lon": -70.0515656,
+    "tags": {
+      "cuisine": "international",
+      "opening_hours": "Mo-Sa 08:00-19:00",
+      "website": "https://organicbodegacafe.com/"
+    }
+  },
+  {
+    "name": "I LOVE ARUBA sign",
+    "category": "landmark",
+    "lat": 12.5210359,
+    "lon": -70.0422578,
+    "tags": {}
+  },
+  {
+    "name": "Magu",
+    "category": "restaurant",
+    "lat": 12.4575503,
+    "lon": -69.9577266,
+    "tags": {}
+  },
+  {
+    "name": "Fusion cuisine Resturant & Bar",
+    "category": "restaurant",
+    "lat": 12.5740556,
+    "lon": -70.0440802,
+    "tags": {
+      "cuisine": "american;italian_pizza;japanese;local;mexican",
+      "opening_hours": "Mo-Th,Su 11:00-01:00; Fr-Sa 11:00-03:00",
+      "website": "https://www.facebook.com/fusioncuisinearuba?mibextid=LQQJ4d"
+    }
+  },
+  {
+    "name": "Salinas",
+    "category": "restaurant",
+    "lat": 12.5978804,
+    "lon": -70.0436164,
+    "tags": {}
+  },
+  {
+    "name": "Aquamarine",
+    "category": "landmark",
+    "lat": 12.5395037,
+    "lon": -69.9465364,
+    "tags": {}
+  },
+  {
+    "name": "Santos",
+    "category": "restaurant",
+    "lat": 12.5181991,
+    "lon": -70.0358164,
+    "tags": {}
+  },
+  {
+    "name": "Santos",
+    "category": "restaurant",
+    "lat": 12.5390388,
+    "lon": -70.0612786,
+    "tags": {
+      "website": "https://santos-aruba.com/"
+    }
+  },
+  {
+    "name": "Oak Restaurant & Bar Aruba",
+    "category": "restaurant",
+    "lat": 12.5842526,
+    "lon": -70.0368346,
+    "tags": {
+      "cuisine": "american",
+      "opening_hours": "Mo-Sa 17:00-22:00",
+      "website": "https://www.oakaruba.com/"
+    }
+  },
+  {
+    "name": "Elements",
+    "category": "restaurant",
+    "lat": 12.542326,
+    "lon": -70.0623208,
+    "tags": {
+      "description": "Adults only (18+)",
+      "opening_hours": "Mo-Su 07:00-22:30",
+      "website": "https://www.elementsaruba.com/"
+    }
+  },
+  {
+    "name": "Sultan restaurant & cafe",
+    "category": "restaurant",
+    "lat": 12.5656722,
+    "lon": -70.0397139,
+    "tags": {
+      "cuisine": "lebanese",
+      "opening_hours": "Su,We-Sa,Tu 11:00-23:00",
+      "website": "https://www.sultanaruba.com/"
+    }
+  },
+  {
+    "name": "Santana Seroe Patrishi (commandeurs graven)",
+    "category": "landmark",
+    "lat": 12.5344011,
+    "lon": -70.017806,
+    "tags": {}
+  },
+  {
+    "name": "Coffeehouse Arikok",
+    "category": "restaurant",
+    "lat": 12.4990358,
+    "lon": -69.9465055,
+    "tags": {
+      "description": "small cafe with cold drinks and small menu with sandwiches, toasties, ice-cream, chips & bars",
+      "opening_hours": "Mo-Su 08:00-15:30",
+      "website": "https://www.arubanationalpark.org/"
+    }
+  },
+  {
+    "name": "Overhanging cliff",
+    "category": "landmark",
+    "lat": 12.5080867,
+    "lon": -69.9933844,
+    "tags": {
+      "description": "Beautiful view of the island under an overhanging cliff of Canashito hill made of black volcanic rock. Also home to a herd of wild goats (chub to in Parliament) and cobwebs of Black Widow spiders."
+    }
+  },
+  {
+    "name": "Cafe Maryli",
+    "category": "restaurant",
+    "lat": 12.5303898,
+    "lon": -70.0320777,
+    "tags": {}
+  },
+  {
+    "name": "Cmart Aruba",
+    "category": "shop",
+    "lat": 12.5182671,
+    "lon": -70.0130777,
+    "tags": {
+      "opening_hours": "Mo 09:00-17:00; Tu-Th,Sa 07:00-21:00; Fr off; Su 09:00-18:00"
+    }
+  },
+  {
+    "name": "I love Aruba sign",
+    "category": "landmark",
+    "lat": 12.5161411,
+    "lon": -70.0371188,
+    "tags": {}
+  },
+  {
+    "name": "Alibaba Grill Bar Restaurant",
+    "category": "restaurant",
+    "lat": 12.5191518,
+    "lon": -70.0362293,
+    "tags": {}
+  },
+  {
+    "name": "Calabria Trattoria",
+    "category": "restaurant",
+    "lat": 12.5463659,
+    "lon": -70.0524136,
+    "tags": {}
+  },
+  {
+    "name": "La Tavola",
+    "category": "restaurant",
+    "lat": 12.4665813,
+    "lon": -69.9708939,
+    "tags": {
+      "cuisine": "venezuelan"
+    }
+  },
+  {
+    "name": "Fusion Restaurant Wine & Piano Bar",
+    "category": "restaurant",
+    "lat": 12.5399158,
+    "lon": -70.061112,
+    "tags": {}
+  },
+  {
+    "name": "El Patio Tacos & Tequila",
+    "category": "restaurant",
+    "lat": 12.539997,
+    "lon": -70.0613708,
+    "tags": {
+      "website": "https://www.elpatioaruba.com/"
+    }
+  },
+  {
+    "name": "The Brownstone",
+    "category": "restaurant",
+    "lat": 12.5401148,
+    "lon": -70.0611321,
+    "tags": {}
+  },
+  {
+    "name": "HUAMEI SUPERMARKET NV",
+    "category": "shop",
+    "lat": 12.523183,
+    "lon": -70.0354227,
+    "tags": {
+      "opening_hours": "Mo-Su 08:00-22:00"
+    }
+  },
+  {
+    "name": "The Bean Corner Caf\u00e9",
+    "category": "restaurant",
+    "lat": 12.5855744,
+    "lon": -70.0362876,
+    "tags": {
+      "website": "https://www.thebeancorneraruba.com/"
+    }
+  },
+  {
+    "name": "Boca Catalina Beach",
+    "category": "beach",
+    "lat": 12.6061843,
+    "lon": -70.0523764,
+    "tags": {}
+  },
+  {
+    "name": "Local Fish Aruba",
+    "category": "restaurant",
+    "lat": 12.5686873,
+    "lon": -70.0442942,
+    "tags": {
+      "cuisine": "fish"
+    }
+  },
+  {
+    "name": "La Bogadera",
+    "category": "restaurant",
+    "lat": 12.5579394,
+    "lon": -70.0310338,
+    "tags": {
+      "cuisine": "breakfast;sandwich",
+      "website": "https://www.facebook.com/LaBogadera.Aruba/"
+    }
+  },
+  {
+    "name": "Hungry Piranha",
+    "category": "restaurant",
+    "lat": 12.5402747,
+    "lon": -70.0610325,
+    "tags": {
+      "opening_hours": "Mo-Th 11:00-21:45, Fr-Su 11:00-22:45",
+      "website": "https://www.facebook.com/Hungrypiranha.Pizza/"
+    }
+  },
+  {
+    "name": "Nusa Aruba",
+    "category": "restaurant",
+    "lat": 12.5191298,
+    "lon": -70.0406421,
+    "tags": {
+      "cuisine": "indonesian;surinamese",
+      "website": "https://www.nusa.aw/"
+    }
+  },
+  {
+    "name": "Cas di Luz",
+    "category": "landmark",
+    "lat": 12.4488127,
+    "lon": -69.9089512,
+    "tags": {}
+  },
+  {
+    "name": "Barefoot Grill",
+    "category": "restaurant",
+    "lat": 12.4151841,
+    "lon": -69.8779651,
+    "tags": {}
+  },
+  {
+    "name": "Rendezvous",
+    "category": "restaurant",
+    "lat": 12.4164786,
+    "lon": -69.8793344,
+    "tags": {}
+  },
+  {
+    "name": "Pepe burger",
+    "category": "restaurant",
+    "lat": 12.5520462,
+    "lon": -70.0433953,
+    "tags": {
+      "cuisine": "burger"
+    }
+  },
+  {
+    "name": "The Coco Caf\u00e9 Aruba",
+    "category": "restaurant",
+    "lat": 12.5830822,
+    "lon": -70.0418835,
+    "tags": {
+      "cuisine": "breakfast;burger;caribbean;coffee_shop;diner;sandwich",
+      "opening_hours": "Mo-Su 08:00-21:00",
+      "website": "https://boardwalkaruba.com/en/eat-drink-coco-cafe-aruba"
+    }
+  },
+  {
+    "name": "La Parcera",
+    "category": "restaurant",
+    "lat": 12.5484183,
+    "lon": -70.0517398,
+    "tags": {
+      "cuisine": "international;local;mexican;regional",
+      "opening_hours": "Tu-Su 11:30-22:00",
+      "website": "https://www.laparceraaruba.com/"
+    }
+  },
+
+  {
+    "name": "Palm Beach",
+    "category": "beach",
+    "lat": 12.5730,
+    "lon": -70.0471,
+    "tags": { "description": "Aruba's most famous white-sand beach strip, lined with hotels and water sports." }
+  },
+  {
+    "name": "Eagle Beach",
+    "category": "beach",
+    "lat": 12.5490,
+    "lon": -70.0612,
+    "tags": { "description": "World-class wide white sand beach, frequently rated one of the best in the Caribbean." }
+  },
+  {
+    "name": "Arashi Beach",
+    "category": "beach",
+    "lat": 12.6143,
+    "lon": -70.0572,
+    "tags": { "description": "Calm, clear waters near the California Lighthouse; great for snorkeling." }
+  },
+  {
+    "name": "Malmok Beach (Boca Catalina)",
+    "category": "beach",
+    "lat": 12.6053,
+    "lon": -70.0532,
+    "tags": { "description": "Shallow, clear beach popular for snorkeling; spotting sea turtles is common." }
+  },
+  {
+    "name": "Rodger's Beach",
+    "category": "beach",
+    "lat": 12.4167,
+    "lon": -69.8794,
+    "tags": { "description": "Calm, protected beach near the refinery, great for families and swimming." }
+  },
+  {
+    "name": "Boca Grandi Beach",
+    "category": "beach",
+    "lat": 12.4363,
+    "lon": -69.8987,
+    "tags": { "description": "Windswept beach on the southeast tip of Aruba, popular with kiteboarders." }
+  },
+  {
+    "name": "Druif Beach",
+    "category": "beach",
+    "lat": 12.5332,
+    "lon": -70.0587,
+    "tags": { "description": "A quieter beach between Eagle Beach and Manchebo Beach." }
+  },
+  {
+    "name": "Surfside Beach",
+    "category": "beach",
+    "lat": 12.5142,
+    "lon": -70.0350,
+    "tags": { "description": "Beach in Oranjestad near the pier and Renaissance Island." }
+  },
+  {
+    "name": "Renaissance Beach (Island)",
+    "category": "beach",
+    "lat": 12.5193,
+    "lon": -70.0398,
+    "tags": { "description": "Private island beach for Renaissance hotel guests; flamingos roam the beach." }
+  },
+  {
+    "name": "Mangel Halto Beach",
+    "category": "beach",
+    "lat": 12.4514,
+    "lon": -69.9559,
+    "tags": { "description": "Snorkeling and calm lagoon beach on the southeast coast near Pos Chikito." }
+  },
+  {
+    "name": "Boca Tabla Beach",
+    "category": "beach",
+    "lat": 12.4991,
+    "lon": -69.9192,
+    "tags": { "description": "Rugged northeast coast beach inside Arikok National Park." }
+  },
+  {
+    "name": "Dos Playa Beach",
+    "category": "beach",
+    "lat": 12.5049,
+    "lon": -69.9183,
+    "tags": { "description": "Two coves connected by a short trail inside Arikok National Park; sea turtles nest here." }
+  },
+  {
+    "name": "Natural Pool (Conchi)",
+    "category": "beach",
+    "lat": 12.5534,
+    "lon": -69.9758,
+    "tags": { "description": "Dramatic volcanic rock pool filled by ocean waves, accessible by 4x4 or hiking." }
+  },
+
+  {
+    "name": "California Lighthouse",
+    "category": "landmark",
+    "lat": 12.6240,
+    "lon": -70.0432,
+    "tags": { "description": "Iconic 19th-century lighthouse at the northern tip of Aruba. Named after the SS California shipwreck." }
+  },
+  {
+    "name": "Hooiberg (Aruba's Haystack)",
+    "category": "landmark",
+    "lat": 12.5025,
+    "lon": -69.9751,
+    "tags": { "description": "Distinctive 165m volcanic formation at the center of the island; 562 steps to panoramic views." }
+  },
+  {
+    "name": "Fort Zoutman",
+    "category": "landmark",
+    "lat": 12.5116,
+    "lon": -70.0292,
+    "tags": { "description": "Aruba's oldest building (1796), home to the Historical Museum of Aruba." }
+  },
+  {
+    "name": "Willem III Tower (Clock Tower)",
+    "category": "landmark",
+    "lat": 12.5117,
+    "lon": -70.0291,
+    "tags": { "description": "Historical clock tower built in 1868, adjacent to Fort Zoutman." }
+  },
+  {
+    "name": "Butterfly Farm Aruba",
+    "category": "landmark",
+    "lat": 12.5762,
+    "lon": -70.0432,
+    "tags": {
+      "description": "Tropical butterfly garden with exotic species from around the world.",
+      "opening_hours": "Mo-Su 08:00-16:30",
+      "website": "https://www.thebutterflyfarm.com/"
+    }
+  },
+  {
+    "name": "Arikok National Park Visitor Center",
+    "category": "landmark",
+    "lat": 12.4974,
+    "lon": -69.9463,
+    "tags": {
+      "description": "Entrance to Arikok National Park — covering nearly 20% of Aruba's land area.",
+      "opening_hours": "Mo-Su 08:00-16:00",
+      "website": "https://www.arubanationalpark.org/"
+    }
+  },
+  {
+    "name": "Casibari Rock Formations",
+    "category": "landmark",
+    "lat": 12.5297,
+    "lon": -69.9953,
+    "tags": { "description": "Giant diorite boulders you can climb for panoramic island views." }
+  },
+  {
+    "name": "Ayo Rock Formations",
+    "category": "landmark",
+    "lat": 12.5177,
+    "lon": -69.9828,
+    "tags": { "description": "Ancient Arawak rock drawings on boulders; spiritually significant site." }
+  },
+  {
+    "name": "Ayo Rock Drawings",
+    "category": "landmark",
+    "lat": 12.5181,
+    "lon": -69.9825,
+    "tags": { "description": "Pre-Columbian Arawak petroglyphs and cave paintings." }
+  },
+  {
+    "name": "Bushiribana Beach (North Coast)",
+    "category": "beach",
+    "lat": 12.5547,
+    "lon": -69.9753,
+    "tags": { "description": "Rugged north coast beach near the gold smelter ruins; rough waves." }
+  },
+  {
+    "name": "Isla di Oro (Sonesta Island)",
+    "category": "beach",
+    "lat": 12.5196,
+    "lon": -70.0413,
+    "tags": { "description": "Private island off Oranjestad with a beach club and water sports." }
+  },
+  {
+    "name": "Wilhelmina Park",
+    "category": "landmark",
+    "lat": 12.5153,
+    "lon": -70.0329,
+    "tags": { "description": "Waterfront park in Oranjestad with a statue of Queen Wilhelmina; a popular gathering spot." }
+  },
+  {
+    "name": "Seroe Colorado Lighthouse",
+    "category": "landmark",
+    "lat": 12.4194,
+    "lon": -69.8676,
+    "tags": { "description": "Small lighthouse at Aruba's southeastern tip near Baby Beach." }
+  },
+  {
+    "name": "Gold Mine Ranch",
+    "category": "landmark",
+    "lat": 12.5356,
+    "lon": -70.0184,
+    "tags": { "description": "Horseback riding ranch with guided tours across Aruba's countryside." }
+  },
+  {
+    "name": "Aruba Aloe Museum & Factory",
+    "category": "landmark",
+    "lat": 12.5212,
+    "lon": -70.0036,
+    "tags": {
+      "description": "Museum and factory showcasing Aruba's historic aloe vera industry.",
+      "opening_hours": "Mo-Fr 08:00-16:30",
+      "website": "https://www.arubaaloefarm.com/"
+    }
+  },
+  {
+    "name": "Cunucu Arikok (Cunucu House)",
+    "category": "landmark",
+    "lat": 12.5086,
+    "lon": -69.9514,
+    "tags": { "description": "Restored traditional Aruban country house (cunucu) inside Arikok National Park." }
+  },
+  {
+    "name": "Savaneta Marine Park",
+    "category": "landmark",
+    "lat": 12.4556,
+    "lon": -69.9557,
+    "tags": { "description": "Protected marine area with excellent snorkeling and dive sites." }
+  },
+  {
+    "name": "Aruba Historical Museum",
+    "category": "landmark",
+    "lat": 12.5116,
+    "lon": -70.0295,
+    "tags": {
+      "description": "Museum inside Fort Zoutman covering Aruba's history from pre-Columbian times.",
+      "opening_hours": "Mo-Fr 08:30-16:00"
+    }
+  },
+  {
+    "name": "De Palm Island",
+    "category": "beach",
+    "lat": 12.4977,
+    "lon": -70.0196,
+    "tags": {
+      "description": "Private island with all-inclusive amenities, water slides, and snorkeling.",
+      "website": "https://www.depalmtours.com/de-palm-island"
+    }
+  },
+  {
+    "name": "Philip's Animal Garden",
+    "category": "landmark",
+    "lat": 12.5459,
+    "lon": -70.0239,
+    "tags": {
+      "description": "Aruba's animal sanctuary with rescued flamingos, deer, and other wildlife.",
+      "opening_hours": "Mo-Su 09:00-17:00",
+      "website": "https://www.philipsanimalgarden.com/"
+    }
+  },
+  {
+    "name": "Tierra del Sol Golf Course",
+    "category": "landmark",
+    "lat": 12.6173,
+    "lon": -70.0527,
+    "tags": {
+      "description": "18-hole championship golf course near the California Lighthouse.",
+      "website": "https://www.tierradelsol.com/"
+    }
+  },
+  {
+    "name": "Oranjestad Waterfront (Renaissance Mall)",
+    "category": "shop",
+    "lat": 12.5172,
+    "lon": -70.0371,
+    "tags": {
+      "description": "Upscale waterfront shopping mall and marina in Oranjestad.",
+      "opening_hours": "Mo-Sa 09:00-20:00; Su 10:00-18:00",
+      "website": "https://www.renaissancearuba.com/"
+    }
+  },
+  {
+    "name": "Main Street Oranjestad",
+    "category": "landmark",
+    "lat": 12.5178,
+    "lon": -70.0348,
+    "tags": { "description": "Aruba's main shopping boulevard in Oranjestad, lined with duty-free shops and colorful Dutch colonial buildings." }
+  },
+  {
+    "name": "Aruba's Small Animal Foundation",
+    "category": "landmark",
+    "lat": 12.5043,
+    "lon": -70.0136,
+    "tags": { "description": "Animal shelter and rescue organization serving Aruba." }
+  },
+  {
+    "name": "Boca Prins (Arikok NP)",
+    "category": "beach",
+    "lat": 12.4975,
+    "lon": -69.9073,
+    "tags": { "description": "Rugged, windswept beach with dramatic sand dunes inside Arikok National Park." }
+  },
+  {
+    "name": "San Nicolas Harbor",
+    "category": "landmark",
+    "lat": 12.4360,
+    "lon": -69.9111,
+    "tags": { "description": "Port and waterfront area in Aruba's second-largest city, San Nicolas." }
+  },
+  {
+    "name": "Charlie's Bar San Nicolas",
+    "category": "restaurant",
+    "lat": 12.4356,
+    "lon": -69.9090,
+    "tags": {
+      "description": "Legendary Aruban bar and restaurant open since 1941.",
+      "opening_hours": "Mo-Sa 11:30-21:00",
+      "website": "https://www.charliesbaruba.com/"
+    }
+  },
+  {
+    "name": "Oranjestad Cruise Terminal",
+    "category": "landmark",
+    "lat": 12.5183,
+    "lon": -70.0405,
+    "tags": { "description": "Main cruise ship pier in Oranjestad, welcoming thousands of visitors daily." }
+  },
+  {
+    "name": "Flamingo Beach at Renaissance",
+    "category": "beach",
+    "lat": 12.5195,
+    "lon": -70.0404,
+    "tags": { "description": "Famous private beach where flamingos roam freely — accessible to Renaissance hotel guests." }
+  },
+  {
+    "name": "Balashi Beer Garden",
+    "category": "restaurant",
+    "lat": 12.4989,
+    "lon": -69.9888,
+    "tags": {
+      "description": "Balashi Brewery's tasting room and beer garden in the heart of Aruba.",
+      "website": "https://www.balashi.com/"
+    }
+  },
+  {
+    "name": "Aruba Tram (Streetcar)",
+    "category": "landmark",
+    "lat": 12.5169,
+    "lon": -70.0355,
+    "tags": { "description": "Historic streetcar route through Oranjestad — great for sightseeing." }
+  }
+]

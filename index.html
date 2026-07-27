@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Arumap - Aruba Bus & Offline Map</title>
+  
+  <!-- SEO Tags -->
+  <meta name="description" content="Arubus timetables, route search, and offline-capable map with beaches, shops, and landmarks for Aruba." />
+  <meta name="theme-color" content="#13162f" />
+  
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app-container">
+    <!-- Map Container -->
+    <div id="map"></div>
+    
+    <!-- Top Search Header -->
+    <header id="search-header" class="glass-panel">
+      <div class="search-row-title">
+        <i class="fa-solid fa-compass transit-accent"></i>
+        <h1>Arumap</h1>
+      </div>
+      
+      <div class="input-group">
+        <div class="input-wrapper">
+          <i class="fa-solid fa-location-dot input-icon start-icon"></i>
+          <input type="text" id="start-input" placeholder="Enter start location..." autocomplete="off" />
+          <button id="use-location-btn" title="Use current location">
+            <i class="fa-solid fa-crosshairs"></i>
+          </button>
+        </div>
+        <div class="autocomplete-list" id="start-autocomplete"></div>
+      </div>
+      
+      <div class="input-group">
+        <div class="input-wrapper">
+          <i class="fa-solid fa-flag-checkered input-icon dest-icon"></i>
+          <input type="text" id="dest-input" placeholder="Enter destination..." autocomplete="off" />
+        </div>
+        <div class="autocomplete-list" id="dest-autocomplete"></div>
+      </div>
+      
+      <div class="input-group">
+        <div class="input-wrapper">
+          <i class="fa-regular fa-clock input-icon" style="color: #f59e0b;"></i>
+          <input type="time" id="dep-time-input" title="Departure Time" />
+          <button id="set-now-btn" title="Set to current time" style="background: none; border: none; color: var(--accent-color); font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 0 8px; white-space: nowrap;">Now</button>
+          <div id="day-toggle" title="Select day type">
+            <button class="day-btn active" id="day-weekday" data-day="weekday">Mon–Fri</button>
+            <button class="day-btn" id="day-weekend" data-day="weekend">Sat–Sun</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="search-actions">
+        <button id="find-route-btn" class="primary-btn">
+          <i class="fa-solid fa-route"></i> Find Route
+        </button>
+        <button id="clear-route-btn" class="secondary-btn">
+          <i class="fa-solid fa-trash"></i> Clear
+        </button>
+      </div>
+    </header>
+    
+    <!-- Quick Filters for Landmarks/POIs -->
+    <nav id="category-bar">
+      <button class="category-btn active" data-category="all">
+        <i class="fa-solid fa-globe"></i> All
+      </button>
+      <button class="category-btn" data-category="beach">
+        <i class="fa-solid fa-umbrella-beach"></i> Beaches
+      </button>
+      <button class="category-btn" data-category="landmark">
+        <i class="fa-solid fa-monument"></i> Landmarks
+      </button>
+      <button class="category-btn" data-category="shop">
+        <i class="fa-solid fa-cart-shopping"></i> Shops
+      </button>
+      <button class="category-btn" data-category="restaurant">
+        <i class="fa-solid fa-utensils"></i> Dining
+      </button>
+    </nav>
+    
+    <!-- Bottom Sheet for Transit Results -->
+    <div id="bottom-sheet" class="glass-panel collapsed">
+      <div id="sheet-handle">
+        <div class="handle-bar"></div>
+      </div>
+      
+      <div class="sheet-content">
+        <div id="results-summary">
+          <div class="summary-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <div class="summary-meta">
+              <span class="route-time" id="route-duration">-- min</span>
+              <span class="route-distance" id="route-distance">-- km</span>
+            </div>
+            <button id="toggle-sheet-btn" title="Toggle directions panel" class="toggle-sheet-btn">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </div>
+          <p id="route-summary-text">Enter start & destination to see your transit path.</p>
+        </div>
+        
+        <div id="route-details" class="hidden">
+          <h3 class="section-title">Directions</h3>
+          <div id="directions-timeline" class="timeline">
+            <!-- Dynamically populated steps -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- Core Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
